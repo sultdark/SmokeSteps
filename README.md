@@ -1,5 +1,8 @@
 # SmokeSteps
 
+> **Works without an internet connection or subscription.**
+> All processing runs locally on your computer. Internet access is needed only for initial setup of this source edition.
+
 ![SmokeSteps logo — Small steps. Less smoke.](assets/smokesteps-logo.png)
 
 ### Understand your patterns. Work toward smoking less each day.
