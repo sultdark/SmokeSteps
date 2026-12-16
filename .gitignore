@@ -1,0 +1,23 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local monitoring data, recordings and exports
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite3-*
+*.db-*
+recordings/
+videos/
+exports/
+data/
+
+# Dependency bundles and local configuration
+wheels/
+.env
+.env.*
+.DS_Store
+Thumbs.db
