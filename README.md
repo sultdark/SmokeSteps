@@ -7,13 +7,13 @@
 
 ### Understand your patterns. Work toward smoking less each day.
 
-A local desktop research prototype that uses a webcam to monitor smoking-related gestures, review session history, and explore patterns over time. It supports experimental workflows for **tobacco cigarettes and cannabis (weed) joints**, including linking repeated sessions to the same registered joint.
+A local desktop research prototype that uses a webcam to monitor smoking-related gestures, review session history, and explore patterns over time. It supports experimental workflows for **tobacco cigarettes and cannabis joints**, including linking repeated sessions to the same registered joint.
 
 > **Research purpose:** This project is intended for research and experimentation into smoking awareness, with the goal of helping users reduce how much they smoke each day. It does not encourage or promote smoking or cannabis use. Its effectiveness in reducing smoking has not been evaluated.
 
 **Version 0.2 · Experimental prototype · Windows · Python 3.12 · Local processing**
 
-[Quick start](#quick-start) · [Screenshots](#screenshots) · [Joint tracking](#cannabis-weed--joint-tracking) · [Privacy](#privacy--storage) · [Validation](VALIDATION.md)
+[Quick start](#quick-start) · [Screenshots](#screenshots) · [Joint tracking](#cannabis--joint-tracking) · [Privacy](#privacy--storage) · [Validation](VALIDATION.md)
 
 ## Screenshots
 
@@ -72,7 +72,7 @@ Start the camera, sit within view, and open **Personal calibration**. Record the
 
 See [START_HERE.txt](START_HERE.txt) for detailed setup, upgrade, camera, and storage instructions.
 
-## Cannabis (weed) & joint tracking
+## Cannabis & joint tracking
 
 The experimental joint-tracking workflow supports items that are used over multiple sessions. Register a joint once to assign an ID such as **J0001**; later sessions can be associated with that same ID.
 
