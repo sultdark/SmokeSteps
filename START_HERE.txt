@@ -1,0 +1,81 @@
+SMOKING MONITOR v0.2 - JOINT TRACKING EXPERIMENT
+
+Install Python 3.12 64-bit, including Tcl/Tk and the Python launcher.
+https://www.python.org/downloads/release/python-31210/
+Extract this entire ZIP, run Setup_Windows.bat once, then
+Start_Windows.bat. Offline edition includes the dependency wheels.
+Normal operation has no internet dependency or subscription.
+
+For an existing v0.1 installation, stop the old app and use this new
+folder. Both versions use %LOCALAPPDATA%\SmokingMonitor. Existing
+session history is preserved and the database gains new tables.
+Keep a copy of that data folder before upgrading if you want a backup.
+
+JOINT TRACKING
+1. Start the camera and complete gesture calibration under Personal
+   calibration. Use an unlit cigarette or joint for pose recordings.
+2. Open Session history > Joint tracking.
+3. For one camera, leave the resting-area index at -1. For a second
+   USB camera, select its index, Apply camera, then Stop/Start the
+   main camera. Keep the laptop camera on your face/hands and aim
+   the other camera at a plain, contrasting resting surface.
+4. Select area 1, 2 or 3. With that area EMPTY, drag a rectangle
+   around it in the tracking preview and click Capture empty area.
+5. Put one joint there, remove your hand, and Register new joint
+   once. This creates a persistent ID such as J0001. Wait at least
+   two seconds with it visible before picking it up.
+6. Return the same joint to the same area between sessions. Stable
+   removal and return are detected automatically. A newly started
+   gesture session can be linked to the single recently removed
+   joint. Resuming the same registered joint keeps its ID.
+7. Select a joint and Mark finished when it is finished or retired.
+   Register a replacement after that. Never treat disappearance as
+   proof that a joint was consumed.
+
+The preview is unmirrored in this window. Resting areas use a
+640x360 processing view. A close, sharp view matters more than a
+high camera-resolution setting in this version. Background capture,
+initial registration, finished status and ambiguous corrections are
+manual. The system does not yet satisfy fully automatic unique
+identification in unrestricted daily life.
+
+CORRECTING ASSOCIATIONS
+Select a session in the MAIN Session history table, then select a
+joint in the tracking window and Link selected history session.
+Use Unlink selected history session to mark an association unknown.
+Your corrections are preserved. Inferred links are shown separately
+from user-confirmed links. Export joint CSV for IDs and methods.
+The ordinary HTML report also includes unique linked-ID totals.
+
+HOW TO INTERPRET THE RESULT
+Three sessions linked to J0001 count as one unique joint ID that day.
+If resumed tomorrow, the same ID counts once in tomorrow's usage too.
+IDs are counted from linked session start dates, not registration dates.
+Possible-gesture sessions may be linked and remain unconfirmed smoking.
+Unassigned sessions mean the unique-joint total can be incomplete.
+Finished totals use your confirmation date and include retired joints.
+Remaining length is relative to the object WHEN REGISTERED. It is an
+experimental geometric estimate, not weight, THC, dose or inhaled
+consumption. No 'joint equivalents consumed' are calculated.
+
+LIMITS
+Keep the camera, surface and object placement plane fixed. A single
+elongated contrasting object is assumed in each area. Background
+subtraction and a simple color comparison can be confused by shadows,
+hands, ash, lighting changes, visually similar replacements or another
+object. Texture recognition, flame/relighting detection, reliable
+re-identification after leaving view and weight sensors are not included.
+Inferred association uses assigned area, a recent pickup, and an
+experimental appearance check. It cannot prove identity. More than one
+missing joint, occlusion, or a stale pickup may prevent automatic links.
+Use a separate representative evaluation before relying on counts.
+
+PRIVACY
+Everything stays local. Video recording remains off by default.
+The additional camera is processed live without video recording or
+video retention in this version. Optional video recording applies only
+to the main camera. Empty-area background images and appearance
+features are saved in history.sqlite3 alongside joint IDs and events.
+They persist until Delete all joint data in the tracking window.
+Stop the camera before deleting. Existing video/history/calibration
+controls remain available. Exported copies are outside automatic cleanup.
