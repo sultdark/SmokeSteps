@@ -1,4 +1,6 @@
-# Smoking Monitor
+# SmokeSteps
+
+![SmokeSteps logo — Small steps. Less smoke.](assets/smokesteps-logo.png)
 
 ### Understand your patterns. Work toward smoking less each day.
 
@@ -11,6 +13,8 @@ A local desktop research prototype that uses a webcam to monitor smoking-related
 [Quick start](#quick-start) · [Screenshots](#screenshots) · [Joint tracking](#cannabis-weed--joint-tracking) · [Privacy](#privacy--storage) · [Validation](VALIDATION.md)
 
 ## Screenshots
+
+*The interface previews show the prototype's original Smoking Monitor name.*
 
 ### Activity dashboard
 
